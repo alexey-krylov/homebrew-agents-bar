@@ -2,8 +2,8 @@ class AgentsBar < Formula
   desc "Track Claude Code, Codex, Hooch Code and Kimi Code sessions in SwiftBar"
   homepage "https://github.com/alexey-krylov/AgentsBar"
   url "https://github.com/alexey-krylov/AgentsBar.git",
-      tag:      "v1.1.1",
-      revision: "d7245c521eaf2212859aea3457274656588b12e8"
+      tag:      "v1.2.0",
+      revision: "af632e58e2e669877b6789d2b052e4a4a7fbba3f"
 
   depends_on :macos
 
